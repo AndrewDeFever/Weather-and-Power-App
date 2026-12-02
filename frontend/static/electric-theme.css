@@ -17,7 +17,7 @@ body{
   color:var(--electric-text);
   background:
     linear-gradient(180deg,rgba(3,9,20,.68),rgba(3,10,22,.86)),
-    url('/static/electric-storm-tile.png?v=20260908a') center top / 920px 920px repeat,
+    url('/static/electric-storm-tile.webp?v=20261202a') center top / 920px 920px repeat,
     var(--electric-bg);
 }
 body::before{
@@ -212,7 +212,7 @@ pre{border-radius:12px;border:1px solid rgba(76,159,255,.18);background:rgba(2,9
 html:not([data-theme="dark"]) body{
   background:
     linear-gradient(180deg,rgba(5,12,26,.50),rgba(6,15,31,.72)),
-    url('/static/electric-storm-tile.png?v=20260908a') center top / 920px 920px repeat,
+    url('/static/electric-storm-tile.webp?v=20261202a') center top / 920px 920px repeat,
     #0a1829;
 }
 html:not([data-theme="dark"]) .input{background:rgba(232,243,255,.90);color:#10233c;border-color:rgba(90,155,209,.28);}

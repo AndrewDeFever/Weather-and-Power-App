@@ -56,7 +56,8 @@ jobs:
           test -s frontend/about.html
           test -s frontend/static/styles.css
           test -s frontend/static/electric-theme.css
-          test -s frontend/static/electric-storm-tile.png
+          test -s frontend/static/electric-storm-tile.webp
+          test -s frontend/static/subreal-weather-logo.webp
           test -s frontend/static/subreal-weather-logo.png
           test -s frontend/static/assets/weather-icons/README.md
           test -s frontend/static/assets/weather-icons/weather/LICENSE

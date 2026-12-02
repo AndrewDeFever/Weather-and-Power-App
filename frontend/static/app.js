@@ -1557,6 +1557,7 @@ function weatherLegendRamp(label, kind, fromColor, toColor) {
   const ramp = document.createElement("div");
   ramp.className = "weather-legend-gradient";
   ramp.style.background = `linear-gradient(90deg,${fromColor},${toColor})`;
+  ramp.setAttribute("role", "img");
   ramp.setAttribute("aria-label", `${label} chance to likely`);
 
   item.append(labelWrap, ramp);
