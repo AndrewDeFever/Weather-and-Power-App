@@ -41,6 +41,11 @@ jobs:
         run: |
           set -euo pipefail
           node --check frontend/static/app.js
+          node --check frontend/static/analytics.js
+          test -s frontend/privacy.html
+          test -s frontend/robots.txt
+          test -s frontend/llms.txt
+          python -c 'import xml.etree.ElementTree as E; E.parse("frontend/sitemap.xml")'
           node --check frontend/static/vendor/leaflet/leaflet-assets.js
           test "$(git hash-object frontend/static/vendor/leaflet/leaflet.js)" = "a3bf693d0fcaff885cc5f21b3a699aaa567b3533"
           test "$(git hash-object frontend/static/vendor/leaflet/leaflet.css)" = "5bffc1c0fcc3ab724643f94f978d1bd23244d690"

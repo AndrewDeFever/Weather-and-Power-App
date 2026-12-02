@@ -131,6 +131,16 @@ jobs:
               --content-type "text/html"
           done
 
+          for file in robots.txt llms.txt sitemap.xml; do
+            case "${file}" in
+              *.xml) mime="application/xml" ;;
+              *) mime="text/plain; charset=utf-8" ;;
+            esac
+            aws s3 cp "frontend/${file}" "s3://${FRONTEND_BUCKET}/${file}" \
+              --only-show-errors --cache-control "no-cache, no-store, must-revalidate" \
+              --content-type "${mime}"
+          done
+
       - name: "Invalidate CloudFront frontend cache"
         if: ${{ env.CLOUDFRONT_DISTRIBUTION_ID != '' }}
         shell: bash
@@ -138,7 +148,7 @@ jobs:
           set -euo pipefail
           aws cloudfront create-invalidation \
             --distribution-id "${CLOUDFRONT_DISTRIBUTION_ID}" \
-            --paths "/" "/index.html" "/about.html" \
+            --paths "/" "/index.html" "/about.html" "/privacy.html" "/robots.txt" "/sitemap.xml" "/llms.txt" "/static/*" \
             --no-cli-pager >/dev/null
           echo "CloudFront invalidation submitted for / and /index.html."
 
