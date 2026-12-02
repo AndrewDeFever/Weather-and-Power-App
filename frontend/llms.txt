@@ -1,0 +1,21 @@
+# Weather & Power
+
+> Public SubReal Studios serverless situational-awareness application combining current weather, time-aware forecast GIS layers, hazards and utility outage context.
+
+- [Dashboard](https://wnp.subrealstudios.com/): Interactive public demonstration.
+- [About](https://wnp.subrealstudios.com/about.html): Architecture, capabilities, data sources and limitations.
+- [Source](https://github.com/AndrewDeFever/Weather-and-Power-App): Public implementation and engineering documentation.
+- [SubReal Studios](https://subrealstudios.com/): Corporate website.
+
+## Capabilities and limitations
+
+- Current conditions, next-24-hours outlook, time-aware weather, temperature, precipitation, wind and hazard layers.
+- Normalized public utility outage context with provider-specific availability and freshness.
+- Synthetic demonstration locations; no private facility data.
+- Public weather and utility sources may be incomplete, delayed or unavailable. Forecast hazards are not equivalent to active warnings. Not an emergency warning service.
+- Serverless AWS architecture, FastAPI, Leaflet, resilient provider integration and AWS OIDC delivery.
+
+## Discovery
+
+- [Sitemap](https://wnp.subrealstudios.com/sitemap.xml)
+- [Privacy](https://wnp.subrealstudios.com/privacy.html)
